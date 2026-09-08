@@ -6,4 +6,8 @@
 <resources>
     <string-array name="configs_base" />
     <string-array name="configs_device" />
+
+    <!-- Product-level flags, applied after configs_device so a product can
+         override the device tree's stock values (overlaid from vendor/). -->
+    <string-array name="configs_product" />
 </resources>
